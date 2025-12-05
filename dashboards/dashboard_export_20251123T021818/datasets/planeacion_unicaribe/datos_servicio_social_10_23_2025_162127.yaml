@@ -1,0 +1,197 @@
+table_name: datos_servicio_social 10/23/2025 16:21:27
+main_dttm_col: fecha_inicio
+description: null
+default_endpoint: null
+offset: 0
+cache_timeout: null
+catalog: planeacion
+schema: null
+sql: "SELECT CASE\r\n\t\t  WHEN s.tipo_proyecto = true THEN 'Interno'\r\n\t\t  WHEN\
+  \ s.tipo_proyecto = false THEN 'Externo'\r\n\t   END AS tipo_proyecto,\r\n\t   s.clase_proyecto,\r\
+  \n\t   s.nombre_proyecto,\r\n\t   s.beneficiarios,\r\n\t   s.fecha_inicio,\r\n\t\
+  \   s.fecha_final,\r\n\t   e.nombre,\r\n\t   e.matricula,\r\n\t   CASE \r\n\t  \
+  \    WHEN e.titulado = true THEN 'Titulado'\r\n\t\t  WHEN e.titulado = false THEN\
+  \ 'No Titulado'\r\n\t   END AS titulado,\r\n\t   CASE\r\n\t   \t  WHEN e.sexo =\
+  \ true THEN 'Hombre'\r\n\t\t  WHEN e.sexo = false THEN 'Mujer'\r\n\t   END AS sexo,\r\
+  \n\t   pe.programa_educativo,\r\n\t   es.estado\r\nFROM servicio_social s\r\nINNER\
+  \ JOIN estudiante e ON e.id_estudiante = s.id_estudiante\r\nINNER JOIN programa_educativo\
+  \ pe ON e.id_programa_educativo = pe.id_programa_educativo\r\nINNER JOIN estado_servicio\
+  \ es ON es.id_estado = s.id_estado"
+params: null
+template_params: null
+filter_select_enabled: true
+fetch_values_predicate: null
+extra: null
+normalize_columns: false
+always_filter_main_dttm: false
+uuid: 97451423-12dd-44fd-b04b-60db87c513a8
+metrics:
+- metric_name: count
+  verbose_name: COUNT(*)
+  metric_type: count
+  expression: COUNT(*)
+  description: null
+  d3format: null
+  currency: null
+  extra:
+    warning_markdown: ''
+  warning_text: null
+columns:
+- column_name: no_iniciados
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: CASE WHEN estado = 'No Iniciado' THEN matricula END
+  description: null
+  python_date_format: null
+  extra: {}
+- column_name: fecha_final
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: DATE
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra: {}
+- column_name: fecha_inicio
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: DATE
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra: {}
+- column_name: programa_educativo
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra: {}
+- column_name: clase_proyecto
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra: {}
+- column_name: nombre_proyecto
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra: {}
+- column_name: tipo_proyecto
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra: {}
+- column_name: matricula
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra: {}
+- column_name: beneficiarios
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra: {}
+- column_name: estado
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra: {}
+- column_name: titulado
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra: {}
+- column_name: nombre
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra: {}
+- column_name: sexo
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra: {}
+version: 1.0.0
+database_uuid: ce750134-a31c-4f6c-b6be-fccd73e28738

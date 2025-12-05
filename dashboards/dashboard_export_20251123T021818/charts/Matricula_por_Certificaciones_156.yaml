@@ -1,0 +1,69 @@
+slice_name: "Matr\xEDcula por Certificaciones"
+description: null
+certified_by: null
+certification_details: null
+viz_type: pie
+params:
+  datasource: 26__table
+  viz_type: pie
+  groupby:
+  - certificacion
+  metric:
+    expressionType: SIMPLE
+    column:
+      advanced_data_type: null
+      changed_on: '2025-10-23T20:54:58.322646'
+      column_name: matricula
+      created_on: '2025-10-23T20:54:58.322642'
+      description: null
+      expression: null
+      extra: '{}'
+      filterable: true
+      groupby: true
+      id: 783
+      is_active: true
+      is_dttm: false
+      python_date_format: null
+      type: STRING
+      type_generic: 1
+      uuid: 0f970b3e-a5d3-40b6-ae5b-1dec627b0b29
+      verbose_name: null
+    aggregate: COUNT_DISTINCT
+    sqlExpression: null
+    datasourceWarning: false
+    hasCustomLabel: true
+    label: 'Estudiantes:'
+    optionName: metric_dxj41r8xetd_8eck3s3syit
+  adhoc_filters:
+  - clause: WHERE
+    subject: fecha_inicio
+    operator: TEMPORAL_RANGE
+    comparator: No filter
+    expressionType: SIMPLE
+  row_limit: 100
+  sort_by_metric: true
+  color_scheme: blueToGreen
+  show_labels_threshold: 5
+  show_legend: false
+  legendType: scroll
+  legendOrientation: top
+  label_type: key_value_percent
+  number_format: SMART_NUMBER
+  date_format: smart_date
+  show_labels: true
+  labels_outside: true
+  label_line: true
+  show_total: true
+  outerRadius: 70
+  donut: true
+  innerRadius: 30
+  extra_form_data: {}
+  dashboards:
+  - 16
+query_context: '{"datasource":{"id":26,"type":"table"},"force":false,"queries":[{"filters":[{"col":"fecha_inicio","op":"TEMPORAL_RANGE","val":"No
+  filter"}],"extras":{"having":"","where":""},"applied_time_extras":{},"columns":["certificacion"],"metrics":[{"expressionType":"SIMPLE","column":{"advanced_data_type":null,"changed_on":"2025-10-23T20:54:58.322646","column_name":"matricula","created_on":"2025-10-23T20:54:58.322642","description":null,"expression":null,"extra":"{}","filterable":true,"groupby":true,"id":783,"is_active":true,"is_dttm":false,"python_date_format":null,"type":"STRING","type_generic":1,"uuid":"0f970b3e-a5d3-40b6-ae5b-1dec627b0b29","verbose_name":null},"aggregate":"COUNT_DISTINCT","sqlExpression":null,"datasourceWarning":false,"hasCustomLabel":true,"label":"Estudiantes:","optionName":"metric_dxj41r8xetd_8eck3s3syit"}],"orderby":[[{"expressionType":"SIMPLE","column":{"advanced_data_type":null,"changed_on":"2025-10-23T20:54:58.322646","column_name":"matricula","created_on":"2025-10-23T20:54:58.322642","description":null,"expression":null,"extra":"{}","filterable":true,"groupby":true,"id":783,"is_active":true,"is_dttm":false,"python_date_format":null,"type":"STRING","type_generic":1,"uuid":"0f970b3e-a5d3-40b6-ae5b-1dec627b0b29","verbose_name":null},"aggregate":"COUNT_DISTINCT","sqlExpression":null,"datasourceWarning":false,"hasCustomLabel":true,"label":"Estudiantes:","optionName":"metric_dxj41r8xetd_8eck3s3syit"},false]],"annotation_layers":[],"row_limit":100,"series_limit":0,"order_desc":true,"url_params":{},"custom_params":{},"custom_form_data":{}}],"form_data":{"datasource":"26__table","viz_type":"pie","groupby":["certificacion"],"metric":{"expressionType":"SIMPLE","column":{"advanced_data_type":null,"changed_on":"2025-10-23T20:54:58.322646","column_name":"matricula","created_on":"2025-10-23T20:54:58.322642","description":null,"expression":null,"extra":"{}","filterable":true,"groupby":true,"id":783,"is_active":true,"is_dttm":false,"python_date_format":null,"type":"STRING","type_generic":1,"uuid":"0f970b3e-a5d3-40b6-ae5b-1dec627b0b29","verbose_name":null},"aggregate":"COUNT_DISTINCT","sqlExpression":null,"datasourceWarning":false,"hasCustomLabel":true,"label":"Estudiantes:","optionName":"metric_dxj41r8xetd_8eck3s3syit"},"adhoc_filters":[{"clause":"WHERE","subject":"fecha_inicio","operator":"TEMPORAL_RANGE","comparator":"No
+  filter","expressionType":"SIMPLE"}],"row_limit":100,"sort_by_metric":true,"color_scheme":"blueToGreen","show_labels_threshold":5,"show_legend":false,"legendType":"scroll","legendOrientation":"top","label_type":"key_value_percent","number_format":"SMART_NUMBER","date_format":"smart_date","show_labels":true,"labels_outside":true,"label_line":true,"show_total":true,"outerRadius":70,"donut":true,"innerRadius":30,"extra_form_data":{},"dashboards":[16],"force":false,"result_format":"json","result_type":"full"},"result_format":"json","result_type":"full"}'
+cache_timeout: null
+uuid: b5b1a550-4e75-43e0-8c65-e55d9695fd63
+version: 1.0.0
+dataset_uuid: 19d791c0-ae29-4ed0-98db-0c9a267dcb6d

@@ -1,0 +1,200 @@
+table_name: datos_desarrollo_estudiantil 10/23/2025 15:54:36
+main_dttm_col: fecha_inicio
+description: null
+default_endpoint: null
+offset: 0
+cache_timeout: null
+catalog: planeacion
+schema: null
+sql: "SELECT  \r\n\t\tCASE \r\n\t\t\tWHEN d.tipo_taller = true THEN 'Cultural y Art\xED\
+  stico'\r\n\t\t\tWHEN d.tipo_taller = false THEN 'Deportivo'\r\n\t\tEND AS tipo_taller,\r\
+  \n\t\tCASE\r\n\t\t\tWHEN d.representante = true THEN 'Representante'\r\n\t\t\tWHEN\
+  \ d.representante = false THEN 'No representante'\r\n\t\tEND AS representante,\r\
+  \n\t\tCASE \r\n\t\t\tWHEN d.selectivo = true THEN 'Selectivo'\r\n\t\t\tWHEN d.selectivo\
+  \ = false THEN 'No selectivo'\r\n\t\tEND AS selectivo,\r\n\t\tCASE\r\n\t\t\tWHEN\
+  \ d.acreditado = true THEN 'Acreditado'\r\n\t\t\tWHEN d.acreditado = false THEN\
+  \ 'No acreditado'\r\n\t\tEND AS acreditado,\r\n\t\td.fecha_inicio,\r\n\t\td.fecha_final,\r\
+  \n\t\td.club,\r\n\t\tnt.nombre AS nombre_taller,\r\n\t\te.nombre,\r\n\t\te.matricula,\r\
+  \n\t\tCASE \r\n\t\t\tWHEN e.sexo = true THEN 'Hombre'\r\n\t\t\tWHEN e.sexo = false\
+  \ THEN 'Mujer'\r\n\t\tEND AS sexo,\r\n\t\tpe.programa_educativo\r\nFROM taller d\r\
+  \nINNER JOIN estudiante e ON e.id_estudiante = d.id_estudiante\r\nINNER JOIN programa_educativo\
+  \ pe ON e.id_programa_educativo = pe.id_programa_educativo\r\nINNER JOIN nombre_taller\
+  \ nt ON d.id_nombre_taller = nt.id_nombre_taller\r\n"
+params: null
+template_params: null
+filter_select_enabled: true
+fetch_values_predicate: null
+extra: null
+normalize_columns: false
+always_filter_main_dttm: false
+uuid: e93fd52a-a958-4612-a7f2-61e8cf602038
+metrics:
+- metric_name: count
+  verbose_name: COUNT(*)
+  metric_type: count
+  expression: COUNT(*)
+  description: null
+  d3format: null
+  currency: null
+  extra:
+    warning_markdown: ''
+  warning_text: null
+columns:
+- column_name: total_acreditados
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: null
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: CASE WHEN acreditado = 'Acreditado' THEN matricula END
+  description: null
+  python_date_format: null
+  extra: {}
+- column_name: fecha_final
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: DATE
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra: {}
+- column_name: fecha_inicio
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: DATE
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra: {}
+- column_name: programa_educativo
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra: {}
+- column_name: nombre_taller
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra: {}
+- column_name: tipo_taller
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra: {}
+- column_name: acreditado
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra: {}
+- column_name: matricula
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra: {}
+- column_name: representante
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra: {}
+- column_name: club
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra: {}
+- column_name: nombre
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra: {}
+- column_name: selectivo
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra: {}
+- column_name: sexo
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra: {}
+version: 1.0.0
+database_uuid: ce750134-a31c-4f6c-b6be-fccd73e28738

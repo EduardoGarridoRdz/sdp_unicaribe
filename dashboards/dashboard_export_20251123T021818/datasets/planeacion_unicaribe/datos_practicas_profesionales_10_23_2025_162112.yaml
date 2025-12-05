@@ -1,0 +1,182 @@
+table_name: datos_practicas_profesionales 10/23/2025 16:21:12
+main_dttm_col: fecha_inicio
+description: null
+default_endpoint: null
+offset: 0
+cache_timeout: null
+catalog: planeacion
+schema: null
+sql: "SELECT \r\n\t   CASE\r\n\t      WHEN p.num_practica = 1 THEN 'Pr\xE1cticas 1'\r\
+  \n\t\t  WHEN p.num_practica = 2 THEN 'Pr\xE1cticas 2'\r\n\t\t  WHEN p.num_practica\
+  \ = 3 THEN 'Pr\xE1cticas Pre-Especialidad'\r\n\t   END AS num_practica,\r\n\t  \
+  \ p.fecha_inicio,\r\n\t   p.fecha_final,\r\n\t   p.empresa,\r\n\t   p.telefon_empresa,\r\
+  \n\t   CASE \r\n\t      WHEN p.contratado = true THEN 'Contratado'\r\n\t\t  WHEN\
+  \ p.contratado = false THEN 'No Contratado'\r\n\t   END AS contratado,\r\n\t   e.matricula,\r\
+  \n\t   e.nombre,\r\n\t   CASE \r\n\t      WHEN e.sexo = true THEN 'Hombre'\r\n\t\
+  \t  WHEN e.sexo = false THEN 'Mujer'\r\n\t   END AS sexo,\r\n\t   pe.programa_educativo\r\
+  \nFROM practica_prof p\r\nINNER JOIN estudiante e ON e.id_estudiante = p.id_estudiante\r\
+  \nINNER JOIN programa_educativo pe ON e.id_programa_educativo = pe.id_programa_educativo"
+params: null
+template_params: null
+filter_select_enabled: true
+fetch_values_predicate: null
+extra: null
+normalize_columns: false
+always_filter_main_dttm: false
+uuid: 3f4087f0-c787-488b-b735-e1fe5c6b4c80
+metrics:
+- metric_name: count
+  verbose_name: COUNT(*)
+  metric_type: count
+  expression: COUNT(*)
+  description: null
+  d3format: null
+  currency: null
+  extra:
+    warning_markdown: ''
+  warning_text: null
+columns:
+- column_name: estudiantes__no_iniciados
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: NUMERIC
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: COUNT(DISTINCT estudiantes)
+  description: null
+  python_date_format: null
+  extra: {}
+- column_name: fecha_final
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: DATE
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra:
+    warning_markdown: null
+- column_name: fecha_inicio
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: DATE
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra:
+    warning_markdown: null
+- column_name: programa_educativo
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra:
+    warning_markdown: null
+- column_name: num_practica
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra:
+    warning_markdown: null
+- column_name: telefon_empresa
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra:
+    warning_markdown: null
+- column_name: contratado
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra:
+    warning_markdown: null
+- column_name: matricula
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra:
+    warning_markdown: null
+- column_name: empresa
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra:
+    warning_markdown: null
+- column_name: nombre
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra:
+    warning_markdown: null
+- column_name: sexo
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra:
+    warning_markdown: null
+version: 1.0.0
+database_uuid: ce750134-a31c-4f6c-b6be-fccd73e28738

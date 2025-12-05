@@ -1,0 +1,71 @@
+slice_name: Tabla Servicios Escolares
+description: null
+certified_by: null
+certification_details: null
+viz_type: table
+params:
+  datasource: 27__table
+  viz_type: table
+  slice_id: 130
+  query_mode: aggregate
+  groupby:
+  - matricula
+  - nombre
+  - curp
+  - direccion
+  - email_personal
+  - telefono
+  - iems_procedencia
+  - generacion
+  - sexo
+  - nombre_discapacidad
+  - motivo_situacion
+  - tipo_beca
+  - derecho_servicio_social
+  - nombre_lengua
+  - titulado
+  - situacion
+  - estatus
+  - ingreso
+  - programa_educativo
+  temporal_columns_lookup:
+    fecha_ingreso: true
+    fecha_nac: true
+    fecha_estatus: true
+    fecha_situacion: true
+  metrics: []
+  all_columns: []
+  percent_metrics: []
+  adhoc_filters:
+  - expressionType: SIMPLE
+    subject: fecha_estatus
+    operator: TEMPORAL_RANGE
+    operatorId: TEMPORAL_RANGE
+    comparator: No filter
+    clause: WHERE
+    sqlExpression: null
+    isExtra: false
+    isNew: false
+    datasourceWarning: false
+    filterOptionName: filter_uvq090008i_4uaf6ohtky
+  order_by_cols: []
+  row_limit: 10000
+  table_timestamp_format: '%d/%m/%Y'
+  page_length: 10
+  include_search: true
+  allow_render_html: true
+  show_cell_bars: true
+  color_pn: true
+  comparison_color_scheme: Green
+  conditional_formatting: []
+  comparison_type: values
+  extra_form_data: {}
+  dashboards:
+  - 12
+query_context: '{"datasource":{"id":27,"type":"table"},"force":false,"queries":[{"filters":[{"col":"fecha_estatus","op":"TEMPORAL_RANGE","val":"No
+  filter"}],"extras":{"having":"","where":""},"applied_time_extras":{},"columns":["matricula","nombre","curp","direccion","email_personal","telefono","iems_procedencia","generacion","sexo","nombre_discapacidad","motivo_situacion","tipo_beca","derecho_servicio_social","nombre_lengua","titulado","situacion","estatus","ingreso","programa_educativo"],"metrics":[],"orderby":[],"annotation_layers":[],"row_limit":10000,"series_limit":0,"order_desc":true,"url_params":{},"custom_params":{},"custom_form_data":{},"post_processing":[],"time_offsets":[]}],"form_data":{"datasource":"27__table","viz_type":"table","slice_id":130,"query_mode":"aggregate","groupby":["matricula","nombre","curp","direccion","email_personal","telefono","iems_procedencia","generacion","sexo","nombre_discapacidad","motivo_situacion","tipo_beca","derecho_servicio_social","nombre_lengua","titulado","situacion","estatus","ingreso","programa_educativo"],"temporal_columns_lookup":{"fecha_ingreso":true,"fecha_nac":true,"fecha_estatus":true,"fecha_situacion":true},"metrics":[],"all_columns":[],"percent_metrics":[],"adhoc_filters":[{"expressionType":"SIMPLE","subject":"fecha_estatus","operator":"TEMPORAL_RANGE","operatorId":"TEMPORAL_RANGE","comparator":"No
+  filter","clause":"WHERE","sqlExpression":null,"isExtra":false,"isNew":false,"datasourceWarning":false,"filterOptionName":"filter_uvq090008i_4uaf6ohtky"}],"order_by_cols":[],"row_limit":10000,"table_timestamp_format":"%d/%m/%Y","page_length":10,"include_search":true,"allow_render_html":true,"show_cell_bars":true,"color_pn":true,"comparison_color_scheme":"Green","conditional_formatting":[],"comparison_type":"values","extra_form_data":{},"dashboards":[12],"force":false,"result_format":"json","result_type":"full"},"result_format":"json","result_type":"full"}'
+cache_timeout: null
+uuid: c2d7645b-5a90-48e1-b2f4-4785de93640d
+version: 1.0.0
+dataset_uuid: 92281792-e138-4e3b-8dd8-317bf5ba6b64

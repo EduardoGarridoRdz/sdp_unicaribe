@@ -1,0 +1,287 @@
+dashboard_title: "Pr\xE1cticas Profesionales"
+description: null
+css: ''
+slug: null
+certified_by: ''
+certification_details: ''
+published: true
+uuid: f838a72c-1416-4126-9a2c-318fbe2ffca3
+position:
+  CHART-explore-131-1:
+    children: []
+    id: CHART-explore-131-1
+    meta:
+      chartId: 131
+      height: 62
+      sliceName: "Pr\xE1cticas Profesionales por Programa Educativo"
+      uuid: 33201e07-f31d-4cb6-b9c1-94656fa3263b
+      width: 12
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-T4CnG6129QhJcODxvkWov
+    type: CHART
+  CHART-explore-132-1:
+    children: []
+    id: CHART-explore-132-1
+    meta:
+      chartId: 132
+      height: 59
+      sliceName: "Nivel de Pr\xE1cticas Profesionales por Programa Educativo"
+      uuid: 766f65b1-a95e-40c9-b8dc-8562dda84a12
+      width: 12
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-4Lnm-oqTiJy3-ff68dYlN
+    type: CHART
+  CHART-explore-133-1:
+    children: []
+    id: CHART-explore-133-1
+    meta:
+      chartId: 133
+      height: 62
+      sliceName: "Contratados por G\xE9nero"
+      uuid: 37fef912-ca5b-46b4-8515-f8d0b65bfe2d
+      width: 7
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-fX30dycJvW30s_fEfxWkG
+    type: CHART
+  CHART-explore-134-1:
+    children: []
+    id: CHART-explore-134-1
+    meta:
+      chartId: 134
+      height: 62
+      sliceName: "Pr\xE1cticas Profesionales por G\xE9nero"
+      uuid: 6e92fd65-cd10-48ed-99d2-a99ffa890805
+      width: 5
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-fX30dycJvW30s_fEfxWkG
+    type: CHART
+  CHART-explore-135-1:
+    children: []
+    id: CHART-explore-135-1
+    meta:
+      chartId: 135
+      height: 62
+      sliceName: Contratados por Programa Educativo
+      uuid: 7bfb77d9-c7ff-4755-a6c7-a9130c8da1b4
+      width: 12
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-C3eZ5NNOucBV3GFuQaEYG
+    type: CHART
+  CHART-explore-136-1:
+    children: []
+    id: CHART-explore-136-1
+    meta:
+      chartId: 136
+      height: 56
+      sliceName: "Tabla Pr\xE1cticas Profesionales"
+      uuid: fec7ac6b-2e8f-413f-83cb-03a73077669f
+      width: 12
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-IBQClyOcxeXuD2xVNGcug
+    type: CHART
+  DASHBOARD_VERSION_KEY: v2
+  GRID_ID:
+    children:
+    - ROW-T4CnG6129QhJcODxvkWov
+    - ROW-4Lnm-oqTiJy3-ff68dYlN
+    - ROW-fX30dycJvW30s_fEfxWkG
+    - ROW-C3eZ5NNOucBV3GFuQaEYG
+    - ROW-IBQClyOcxeXuD2xVNGcug
+    id: GRID_ID
+    parents:
+    - ROOT_ID
+    type: GRID
+  HEADER_ID:
+    id: HEADER_ID
+    meta:
+      text: "Pr\xE1cticas Profesionales"
+    type: HEADER
+  ROOT_ID:
+    children:
+    - GRID_ID
+    id: ROOT_ID
+    type: ROOT
+  ROW-4Lnm-oqTiJy3-ff68dYlN:
+    children:
+    - CHART-explore-132-1
+    id: ROW-4Lnm-oqTiJy3-ff68dYlN
+    meta:
+      '0': ROOT_ID
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    type: ROW
+  ROW-C3eZ5NNOucBV3GFuQaEYG:
+    children:
+    - CHART-explore-135-1
+    id: ROW-C3eZ5NNOucBV3GFuQaEYG
+    meta:
+      '0': ROOT_ID
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    type: ROW
+  ROW-IBQClyOcxeXuD2xVNGcug:
+    children:
+    - CHART-explore-136-1
+    id: ROW-IBQClyOcxeXuD2xVNGcug
+    meta:
+      '0': ROOT_ID
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    type: ROW
+  ROW-T4CnG6129QhJcODxvkWov:
+    children:
+    - CHART-explore-131-1
+    id: ROW-T4CnG6129QhJcODxvkWov
+    meta:
+      '0': ROOT_ID
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    type: ROW
+  ROW-fX30dycJvW30s_fEfxWkG:
+    children:
+    - CHART-explore-133-1
+    - CHART-explore-134-1
+    id: ROW-fX30dycJvW30s_fEfxWkG
+    meta:
+      '0': ROOT_ID
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    type: ROW
+metadata:
+  chart_configuration:
+    '131':
+      id: 131
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 132
+        - 133
+        - 134
+        - 135
+        - 136
+    '132':
+      id: 132
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 131
+        - 133
+        - 134
+        - 135
+        - 136
+    '133':
+      id: 133
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 131
+        - 132
+        - 134
+        - 135
+        - 136
+    '134':
+      id: 134
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 131
+        - 132
+        - 133
+        - 135
+        - 136
+    '135':
+      id: 135
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 131
+        - 132
+        - 133
+        - 134
+        - 136
+    '136':
+      id: 136
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 131
+        - 132
+        - 133
+        - 134
+        - 135
+  global_chart_configuration:
+    scope:
+      rootPath:
+      - ROOT_ID
+      excluded: []
+    chartsInScope:
+    - 131
+    - 132
+    - 133
+    - 134
+    - 135
+    - 136
+  color_scheme: ''
+  refresh_frequency: 0
+  expanded_slices: {}
+  label_colors: {}
+  timed_refresh_immune_slices: []
+  cross_filters_enabled: true
+  default_filters: '{}'
+  shared_label_colors:
+  - 'Estudiantes:'
+  map_label_colors:
+    'Estudiantes:': '#3200A7'
+    Hombre, No Contratado: '#3200A7'
+    Mujer, No Contratado: '#004CDA'
+    Hombre, Contratado: '#0074F1'
+    Mujer, Contratado: '#0096EF'
+    No Contratado: '#3200A7'
+    Contratado: '#004CDA'
+    "Pr\xE1cticas 2": '#3200A7'
+    "Pr\xE1cticas 1": '#004CDA'
+    "Pr\xE1cticas Pre-Especialidad": '#0074F1'
+    <NULL>: '#0096EF'
+  color_scheme_domain: []
+  native_filter_configuration:
+  - id: NATIVE_FILTER-hf7X4dsjpfKIh_DRYSu3V
+    controlValues:
+      enableEmptyFilter: false
+    name: Trimestre
+    filterType: filter_time
+    targets:
+    - {}
+    defaultDataMask:
+      extraFormData: {}
+      filterState: {}
+      ownState: {}
+    cascadeParentIds: []
+    scope:
+      excluded: []
+      rootPath:
+      - ROOT_ID
+    type: NATIVE_FILTER
+    description: ''
+version: 1.0.0

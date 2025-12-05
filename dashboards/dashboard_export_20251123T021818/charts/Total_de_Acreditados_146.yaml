@@ -1,0 +1,60 @@
+slice_name: Total de Acreditados
+description: null
+certified_by: null
+certification_details: null
+viz_type: big_number_total
+params:
+  datasource: 25__table
+  viz_type: big_number_total
+  metric:
+    expressionType: SIMPLE
+    column:
+      advanced_data_type: null
+      changed_on: '2025-10-25T20:04:20.728019'
+      column_name: total_acreditados
+      created_on: '2025-10-25T20:04:20.728012'
+      description: null
+      expression: CASE WHEN acreditado = 'Acreditado' THEN matricula END
+      extra: '{}'
+      filterable: true
+      groupby: true
+      id: 853
+      is_active: true
+      is_dttm: false
+      python_date_format: null
+      type: null
+      type_generic: null
+      uuid: 1098ce91-fb47-460d-bb23-2e01e816c684
+      verbose_name: null
+    aggregate: COUNT_DISTINCT
+    sqlExpression: null
+    datasourceWarning: false
+    hasCustomLabel: true
+    label: Total de Acreditados
+    optionName: metric_pm8x0lq6q3_3277gkggwzg
+  adhoc_filters:
+  - clause: WHERE
+    subject: fecha_inicio
+    operator: TEMPORAL_RANGE
+    comparator: No filter
+    expressionType: SIMPLE
+  subheader: Total de Acreditados
+  header_font_size: 0.4
+  subheader_font_size: 0.15
+  y_axis_format: ~g
+  time_format: smart_date
+  conditional_formatting: []
+  extra_form_data: {}
+  dashboards:
+  - 14
+query_context: '{"datasource":{"id":25,"type":"table"},"force":false,"queries":[{"filters":[{"col":"fecha_inicio","op":"TEMPORAL_RANGE","val":"No
+  filter"}],"extras":{"having":"","where":""},"applied_time_extras":{},"columns":[],"metrics":[{"expressionType":"SIMPLE","column":{"advanced_data_type":null,"changed_on":"2025-10-25T20:04:20.728019","column_name":"total_acreditados","created_on":"2025-10-25T20:04:20.728012","description":null,"expression":"CASE
+  WHEN acreditado = ''Acreditado'' THEN matricula END","extra":"{}","filterable":true,"groupby":true,"id":853,"is_active":true,"is_dttm":false,"python_date_format":null,"type":null,"type_generic":null,"uuid":"1098ce91-fb47-460d-bb23-2e01e816c684","verbose_name":null},"aggregate":"COUNT_DISTINCT","sqlExpression":null,"datasourceWarning":false,"hasCustomLabel":true,"label":"Total
+  de Acreditados","optionName":"metric_pm8x0lq6q3_3277gkggwzg"}],"annotation_layers":[],"series_limit":0,"order_desc":true,"url_params":{},"custom_params":{},"custom_form_data":{}}],"form_data":{"datasource":"25__table","viz_type":"big_number_total","metric":{"expressionType":"SIMPLE","column":{"advanced_data_type":null,"changed_on":"2025-10-25T20:04:20.728019","column_name":"total_acreditados","created_on":"2025-10-25T20:04:20.728012","description":null,"expression":"CASE
+  WHEN acreditado = ''Acreditado'' THEN matricula END","extra":"{}","filterable":true,"groupby":true,"id":853,"is_active":true,"is_dttm":false,"python_date_format":null,"type":null,"type_generic":null,"uuid":"1098ce91-fb47-460d-bb23-2e01e816c684","verbose_name":null},"aggregate":"COUNT_DISTINCT","sqlExpression":null,"datasourceWarning":false,"hasCustomLabel":true,"label":"Total
+  de Acreditados","optionName":"metric_pm8x0lq6q3_3277gkggwzg"},"adhoc_filters":[{"clause":"WHERE","subject":"fecha_inicio","operator":"TEMPORAL_RANGE","comparator":"No
+  filter","expressionType":"SIMPLE"}],"subheader":"Total de Acreditados","header_font_size":0.4,"subheader_font_size":0.15,"y_axis_format":"~g","time_format":"smart_date","conditional_formatting":[],"extra_form_data":{},"dashboards":[14],"force":false,"result_format":"json","result_type":"full"},"result_format":"json","result_type":"full"}'
+cache_timeout: null
+uuid: 7c863dd8-6882-4eb8-b703-f756129d4051
+version: 1.0.0
+dataset_uuid: e93fd52a-a958-4612-a7f2-61e8cf602038

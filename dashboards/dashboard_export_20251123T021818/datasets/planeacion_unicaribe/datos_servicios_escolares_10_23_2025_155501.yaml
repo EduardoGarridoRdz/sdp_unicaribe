@@ -1,0 +1,420 @@
+table_name: datos_servicios_escolares 10/23/2025 15:55:01
+main_dttm_col: fecha_ingreso
+description: null
+default_endpoint: null
+offset: 0
+cache_timeout: null
+catalog: planeacion
+schema: null
+sql: "SELECT e.matricula,\r\n\t   e.nombre,\r\n\t   e.curp,\r\n\t   e.direccion,\r\
+  \n\t   e.email_personal,\r\n\t   e.telefono,\r\n\t   e.iems_procedencia,\r\n\t \
+  \  e.generacion,\r\n\t   e.fecha_ingreso,\r\n\t   CASE \r\n\t      WHEN e.sexo =\
+  \ true THEN 'Hombre'\r\n\t\t  WHEN e.sexo = false THEN 'Mujer'\r\n\t   END AS sexo,\r\
+  \n\t   CASE \r\n\t   \t  WHEN e.discapacidad = true THEN 'Con Discapacidad'\r\n\t\
+  \   \t  WHEN e.discapacidad = false THEN 'Sin Discapacidad'\r\n\t   END AS discapacidad,\r\
+  \n\t   CASE\r\n\t   \t  WHEN e.nombre_discapacidad = ' ' THEN 'Sin Discapacidad'\r\
+  \n\t\t  ELSE e.nombre_discapacidad\r\n\t   END AS nombre_discapacidad,\r\n\t   e.motivo_situacion,\r\
+  \n\t   CASE\r\n\t   \t  WHEN e.beca = true THEN 'Becado'\r\n\t\t  WHEN e.beca =\
+  \ false THEN 'No Becado'\r\n\t   END AS beca,\r\n\t   CASE \r\n\t   \t   WHEN e.tipo_beca\
+  \ = ' ' THEN 'Sin Beca'\r\n\t   \t   ELSE e.tipo_beca\r\n\t   END AS tipo_beca,\r\
+  \n\t   CASE \r\n\t      WHEN e.derecho_servicio_social = true THEN 'Si'\r\n\t\t\
+  \  WHEN e.derecho_servicio_social = false THEN 'No'\r\n\t   END AS derecho_servicio_social,\r\
+  \n\t   e.fecha_nac,\r\n\t   CASE \r\n\t   \t  WHEN e.hablante_indigena = true THEN\
+  \ 'Es Hablante'\r\n\t\t  WHEN e.hablante_indigena = false THEN 'No Hablante'\r\n\
+  \t   END AS hablante_indigena,\r\n\t   CASE\r\n\t      WHEN e.nombre_lengua = '\
+  \ ' THEN 'Sin Lengua Indigena'\r\n\t\t  ELSE e.nombre_lengua\r\n\t   END AS nombre_lengua,\r\
+  \n\t   e.promedio,\r\n\t   CASE \r\n\t      WHEN e.titulado = true THEN 'Si'\r\n\
+  \t\t  WHEN e.titulado = false THEN 'No'\r\n\t   END AS titulado,\r\n\t   s.situacion,\
+  \ \r\n\t   es.estatus, \r\n\t   ti.ingreso, \r\n\t   pe.programa_educativo, \r\n\
+  \t   he.fecha_estatus, \r\n\t   hs.fecha_situacion\r\nFROM estudiante e\r\nINNER\
+  \ JOIN situacion s ON e.id_situacion = s.id_situacion\r\nINNER JOIN estatus es ON\
+  \ e.id_estatus = es.id_estatus\r\nINNER JOIN tipo_ingreso ti ON e.id_tipo_ingreso\
+  \ = ti.id_tipo_ingreso\r\nINNER JOIN programa_educativo pe ON e.id_programa_educativo\
+  \ = pe.id_programa_educativo\r\nINNER JOIN historial_estatus he ON e.id_estudiante\
+  \ = he.id_estudiante\r\nINNER JOIN historial_situacion hs ON e.id_estudiante = hs.id_estudiante;"
+params: null
+template_params: null
+filter_select_enabled: true
+fetch_values_predicate: null
+extra: null
+normalize_columns: false
+always_filter_main_dttm: false
+uuid: 92281792-e138-4e3b-8dd8-317bf5ba6b64
+metrics:
+- metric_name: count
+  verbose_name: COUNT(*)
+  metric_type: count
+  expression: COUNT(*)
+  description: null
+  d3format: null
+  currency: null
+  extra:
+    warning_markdown: ''
+  warning_text: null
+columns:
+- column_name: fechas
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: DATETIME
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: DISTINCT fecha_estatus, fecha_situacion
+  description: null
+  python_date_format: null
+  extra:
+    warning_markdown: null
+- column_name: fecha_situacion
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: DATE
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra:
+    warning_markdown: null
+- column_name: fecha_nac
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: DATE
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra:
+    warning_markdown: null
+- column_name: fecha_estatus
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: DATE
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra:
+    warning_markdown: null
+- column_name: fecha_ingreso
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: DATE
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra:
+    warning_markdown: null
+- column_name: promedio
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: FLOAT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra:
+    warning_markdown: null
+- column_name: derecho_servicio_social
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra:
+    warning_markdown: null
+- column_name: nombre_discapacidad
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra:
+    warning_markdown: null
+- column_name: hablante_indigena
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra:
+    warning_markdown: null
+- column_name: programa_educativo
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra:
+    warning_markdown: null
+- column_name: email_personal
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra:
+    warning_markdown: null
+- column_name: tipo_beca
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra:
+    warning_markdown: null
+- column_name: nombre_lengua
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra:
+    warning_markdown: null
+- column_name: iems_procedencia
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra:
+    warning_markdown: null
+- column_name: motivo_situacion
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra:
+    warning_markdown: null
+- column_name: discapacidad
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra:
+    warning_markdown: null
+- column_name: matricula
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra:
+    warning_markdown: null
+- column_name: beca
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra:
+    warning_markdown: null
+- column_name: generacion
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra:
+    warning_markdown: null
+- column_name: situacion
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra:
+    warning_markdown: null
+- column_name: titulado
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra:
+    warning_markdown: null
+- column_name: estatus
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra:
+    warning_markdown: null
+- column_name: nombre
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra:
+    warning_markdown: null
+- column_name: direccion
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra:
+    warning_markdown: null
+- column_name: curp
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra:
+    warning_markdown: null
+- column_name: telefono
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra:
+    warning_markdown: null
+- column_name: ingreso
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra:
+    warning_markdown: null
+- column_name: sexo
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra:
+    warning_markdown: null
+version: 1.0.0
+database_uuid: ce750134-a31c-4f6c-b6be-fccd73e28738

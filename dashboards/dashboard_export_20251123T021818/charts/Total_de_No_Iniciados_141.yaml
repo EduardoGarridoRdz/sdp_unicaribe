@@ -1,0 +1,59 @@
+slice_name: Total de No Iniciados
+description: null
+certified_by: null
+certification_details: null
+viz_type: big_number_total
+params:
+  datasource: 29__table
+  viz_type: big_number_total
+  metric:
+    expressionType: SIMPLE
+    column:
+      advanced_data_type: null
+      changed_on: '2025-10-25T07:31:03.956792'
+      column_name: no_iniciados
+      created_on: '2025-10-25T07:31:03.956781'
+      description: null
+      expression: CASE WHEN estado = 'No Iniciado' THEN matricula END
+      extra: '{}'
+      filterable: true
+      groupby: true
+      id: 852
+      is_active: true
+      is_dttm: false
+      python_date_format: null
+      type: STRING
+      type_generic: 1
+      uuid: 9d0ad167-0fea-47d7-87fa-7487c1dbf2fc
+      verbose_name: null
+    aggregate: COUNT_DISTINCT
+    sqlExpression: null
+    datasourceWarning: false
+    hasCustomLabel: true
+    label: No Iniciados
+    optionName: metric_6vd3bpph4de_b07et00oro
+  adhoc_filters:
+  - clause: WHERE
+    subject: fecha_inicio
+    operator: TEMPORAL_RANGE
+    comparator: No filter
+    expressionType: SIMPLE
+  header_font_size: 0.4
+  subheader_font_size: 0.2
+  y_axis_format: ~g
+  time_format: smart_date
+  conditional_formatting: []
+  extra_form_data: {}
+  dashboards:
+  - 13
+query_context: '{"datasource":{"id":29,"type":"table"},"force":false,"queries":[{"filters":[{"col":"fecha_inicio","op":"TEMPORAL_RANGE","val":"No
+  filter"}],"extras":{"having":"","where":""},"applied_time_extras":{},"columns":[],"metrics":[{"expressionType":"SIMPLE","column":{"advanced_data_type":null,"changed_on":"2025-10-25T07:31:03.956792","column_name":"no_iniciados","created_on":"2025-10-25T07:31:03.956781","description":null,"expression":"CASE
+  WHEN estado = ''No Iniciado'' THEN matricula END","extra":"{}","filterable":true,"groupby":true,"id":852,"is_active":true,"is_dttm":false,"python_date_format":null,"type":"STRING","type_generic":1,"uuid":"9d0ad167-0fea-47d7-87fa-7487c1dbf2fc","verbose_name":null},"aggregate":"COUNT_DISTINCT","sqlExpression":null,"datasourceWarning":false,"hasCustomLabel":true,"label":"No
+  Iniciados","optionName":"metric_6vd3bpph4de_b07et00oro"}],"annotation_layers":[],"series_limit":0,"order_desc":true,"url_params":{},"custom_params":{},"custom_form_data":{}}],"form_data":{"datasource":"29__table","viz_type":"big_number_total","metric":{"expressionType":"SIMPLE","column":{"advanced_data_type":null,"changed_on":"2025-10-25T07:31:03.956792","column_name":"no_iniciados","created_on":"2025-10-25T07:31:03.956781","description":null,"expression":"CASE
+  WHEN estado = ''No Iniciado'' THEN matricula END","extra":"{}","filterable":true,"groupby":true,"id":852,"is_active":true,"is_dttm":false,"python_date_format":null,"type":"STRING","type_generic":1,"uuid":"9d0ad167-0fea-47d7-87fa-7487c1dbf2fc","verbose_name":null},"aggregate":"COUNT_DISTINCT","sqlExpression":null,"datasourceWarning":false,"hasCustomLabel":true,"label":"No
+  Iniciados","optionName":"metric_6vd3bpph4de_b07et00oro"},"adhoc_filters":[{"clause":"WHERE","subject":"fecha_inicio","operator":"TEMPORAL_RANGE","comparator":"No
+  filter","expressionType":"SIMPLE"}],"header_font_size":0.4,"subheader_font_size":0.2,"y_axis_format":"~g","time_format":"smart_date","conditional_formatting":[],"extra_form_data":{},"dashboards":[13],"force":false,"result_format":"json","result_type":"full"},"result_format":"json","result_type":"full"}'
+cache_timeout: null
+uuid: 12b4b0d5-6130-4be3-9105-c2c79ee95e24
+version: 1.0.0
+dataset_uuid: 97451423-12dd-44fd-b04b-60db87c513a8

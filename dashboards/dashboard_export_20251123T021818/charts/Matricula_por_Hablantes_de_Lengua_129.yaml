@@ -1,0 +1,76 @@
+slice_name: "Matr\xEDcula por Hablantes de Lengua"
+description: null
+certified_by: null
+certification_details: null
+viz_type: pie
+params:
+  datasource: 27__table
+  viz_type: pie
+  slice_id: 129
+  groupby:
+  - hablante_indigena
+  - nombre_lengua
+  metric:
+    aggregate: COUNT_DISTINCT
+    column:
+      advanced_data_type: null
+      certification_details: null
+      certified_by: null
+      column_name: matricula
+      description: null
+      expression: null
+      filterable: true
+      groupby: true
+      id: 786
+      is_certified: false
+      is_dttm: false
+      python_date_format: null
+      type: STRING
+      type_generic: 1
+      verbose_name: null
+      warning_markdown: null
+    datasourceWarning: false
+    expressionType: SIMPLE
+    hasCustomLabel: true
+    label: 'Estudiantes:'
+    optionName: metric_ewztlhioxt9_khbrxlk95hn
+    sqlExpression: null
+  adhoc_filters:
+  - expressionType: SIMPLE
+    subject: fecha_estatus
+    operator: TEMPORAL_RANGE
+    operatorId: TEMPORAL_RANGE
+    comparator: No filter
+    clause: WHERE
+    sqlExpression: null
+    isExtra: false
+    isNew: false
+    datasourceWarning: false
+    filterOptionName: filter_uwaa25x4uvp_08pyyiki5hgx
+  row_limit: 100
+  sort_by_metric: true
+  color_scheme: blueToGreen
+  show_labels_threshold: 5
+  show_legend: true
+  legendType: scroll
+  legendOrientation: bottom
+  label_type: key_value_percent
+  number_format: ~g
+  date_format: smart_date
+  show_labels: true
+  labels_outside: true
+  label_line: true
+  show_total: true
+  outerRadius: 70
+  donut: true
+  innerRadius: 30
+  extra_form_data: {}
+  dashboards:
+  - 12
+query_context: '{"datasource":{"id":27,"type":"table"},"force":false,"queries":[{"filters":[{"col":"fecha_estatus","op":"TEMPORAL_RANGE","val":"No
+  filter"}],"extras":{"having":"","where":""},"applied_time_extras":{},"columns":["hablante_indigena","nombre_lengua"],"metrics":[{"aggregate":"COUNT_DISTINCT","column":{"advanced_data_type":null,"certification_details":null,"certified_by":null,"column_name":"matricula","description":null,"expression":null,"filterable":true,"groupby":true,"id":786,"is_certified":false,"is_dttm":false,"python_date_format":null,"type":"STRING","type_generic":1,"verbose_name":null,"warning_markdown":null},"datasourceWarning":false,"expressionType":"SIMPLE","hasCustomLabel":true,"label":"Estudiantes:","optionName":"metric_ewztlhioxt9_khbrxlk95hn","sqlExpression":null}],"orderby":[[{"aggregate":"COUNT_DISTINCT","column":{"advanced_data_type":null,"certification_details":null,"certified_by":null,"column_name":"matricula","description":null,"expression":null,"filterable":true,"groupby":true,"id":786,"is_certified":false,"is_dttm":false,"python_date_format":null,"type":"STRING","type_generic":1,"verbose_name":null,"warning_markdown":null},"datasourceWarning":false,"expressionType":"SIMPLE","hasCustomLabel":true,"label":"Estudiantes:","optionName":"metric_ewztlhioxt9_khbrxlk95hn","sqlExpression":null},false]],"annotation_layers":[],"row_limit":100,"series_limit":0,"order_desc":true,"url_params":{},"custom_params":{},"custom_form_data":{}}],"form_data":{"datasource":"27__table","viz_type":"pie","slice_id":129,"groupby":["hablante_indigena","nombre_lengua"],"metric":{"aggregate":"COUNT_DISTINCT","column":{"advanced_data_type":null,"certification_details":null,"certified_by":null,"column_name":"matricula","description":null,"expression":null,"filterable":true,"groupby":true,"id":786,"is_certified":false,"is_dttm":false,"python_date_format":null,"type":"STRING","type_generic":1,"verbose_name":null,"warning_markdown":null},"datasourceWarning":false,"expressionType":"SIMPLE","hasCustomLabel":true,"label":"Estudiantes:","optionName":"metric_ewztlhioxt9_khbrxlk95hn","sqlExpression":null},"adhoc_filters":[{"expressionType":"SIMPLE","subject":"fecha_estatus","operator":"TEMPORAL_RANGE","operatorId":"TEMPORAL_RANGE","comparator":"No
+  filter","clause":"WHERE","sqlExpression":null,"isExtra":false,"isNew":false,"datasourceWarning":false,"filterOptionName":"filter_uwaa25x4uvp_08pyyiki5hgx"}],"row_limit":100,"sort_by_metric":true,"color_scheme":"blueToGreen","show_labels_threshold":5,"show_legend":true,"legendType":"scroll","legendOrientation":"bottom","label_type":"key_value_percent","number_format":"~g","date_format":"smart_date","show_labels":true,"labels_outside":true,"label_line":true,"show_total":true,"outerRadius":70,"donut":true,"innerRadius":30,"extra_form_data":{},"dashboards":[12],"force":false,"result_format":"json","result_type":"full"},"result_format":"json","result_type":"full"}'
+cache_timeout: null
+uuid: 99ba627a-e37d-44f6-91fc-e61e3d8c5595
+version: 1.0.0
+dataset_uuid: 92281792-e138-4e3b-8dd8-317bf5ba6b64

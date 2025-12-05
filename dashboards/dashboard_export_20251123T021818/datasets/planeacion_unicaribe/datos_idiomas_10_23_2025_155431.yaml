@@ -1,0 +1,172 @@
+table_name: datos_idiomas 10/23/2025 15:54:31
+main_dttm_col: fecha_inicio
+description: null
+default_endpoint: null
+offset: 0
+cache_timeout: null
+catalog: planeacion
+schema: null
+sql: "SELECT  i.idioma,\r\n\t\tCASE \r\n\t\t\tWHEN i.nivel = '1' THEN 'Nivel 1'\r\n\
+  \t\t\tWHEN i.nivel = '2' THEN 'Nivel 2'\r\n\t\t\tWHEN i.nivel = '3' THEN 'Nivel\
+  \ 3'\r\n\t\t\tWHEN i.nivel = '4' THEN 'Nivel 4'\r\n\t\tELSE i.nivel\r\n\t\tEND AS\
+  \ nivel,\r\n\t\tCASE \r\n\t\t\tWHEN i.acreditado = true THEN 'Acreditado'\r\n\t\t\
+  \tWHEN i.acreditado = false THEN 'No acreditado'\r\n\t\tEND AS acreditado,\r\n\t\
+  \ti.certificacion,\r\n\t\ti.fecha_inicio,\r\n\t\ti.fecha_final,\r\n\t\te.nombre,\r\
+  \n\t\te.matricula,\r\n\t\tCASE \r\n\t\t\tWHEN e.sexo = true THEN 'Hombre'\r\n\t\t\
+  \tWHEN e.sexo = false THEN 'Mujer'\r\n\t\tEND AS sexo,\r\n\t\tpe.programa_educativo\r\
+  \n\tFROM idioma i\r\nINNER JOIN estudiante e ON e.id_estudiante = i.estudiante\r\
+  \nINNER JOIN programa_educativo pe ON pe.id_programa_educativo = e.id_programa_educativo"
+params: null
+template_params: null
+filter_select_enabled: true
+fetch_values_predicate: null
+extra: null
+normalize_columns: false
+always_filter_main_dttm: false
+uuid: 19d791c0-ae29-4ed0-98db-0c9a267dcb6d
+metrics:
+- metric_name: count
+  verbose_name: COUNT(*)
+  metric_type: count
+  expression: COUNT(*)
+  description: null
+  d3format: null
+  currency: null
+  extra:
+    warning_markdown: ''
+  warning_text: null
+columns:
+- column_name: total_acreditados
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: null
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: CASE WHEN acreditado = 'Acreditado' THEN matricula END
+  description: null
+  python_date_format: null
+  extra: {}
+- column_name: fecha_final
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: DATE
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra: {}
+- column_name: fecha_inicio
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: DATE
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra: {}
+- column_name: programa_educativo
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra: {}
+- column_name: acreditado
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra: {}
+- column_name: matricula
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra: {}
+- column_name: certificacion
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra: {}
+- column_name: idioma
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra: {}
+- column_name: nombre
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra: {}
+- column_name: nivel
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra: {}
+- column_name: sexo
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  extra: {}
+version: 1.0.0
+database_uuid: ce750134-a31c-4f6c-b6be-fccd73e28738

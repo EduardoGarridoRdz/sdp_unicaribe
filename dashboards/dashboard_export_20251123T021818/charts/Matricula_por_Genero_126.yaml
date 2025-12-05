@@ -1,0 +1,68 @@
+slice_name: "Matr\xEDcula por G\xE9nero"
+description: null
+certified_by: null
+certification_details: null
+viz_type: sunburst_v2
+params:
+  datasource: 27__table
+  viz_type: sunburst_v2
+  slice_id: 126
+  columns:
+  - sexo
+  metric:
+    aggregate: COUNT_DISTINCT
+    column:
+      advanced_data_type: null
+      certification_details: null
+      certified_by: null
+      column_name: matricula
+      description: null
+      expression: null
+      filterable: true
+      groupby: true
+      id: 786
+      is_certified: false
+      is_dttm: false
+      python_date_format: null
+      type: STRING
+      type_generic: 1
+      verbose_name: null
+      warning_markdown: null
+    datasourceWarning: false
+    expressionType: SIMPLE
+    hasCustomLabel: true
+    label: 'Estudiantes:'
+    optionName: metric_ymb9sqfq31_iw3d9xfb6en
+    sqlExpression: null
+  adhoc_filters:
+  - expressionType: SIMPLE
+    subject: fecha_estatus
+    operator: TEMPORAL_RANGE
+    operatorId: TEMPORAL_RANGE
+    comparator: No filter
+    clause: WHERE
+    sqlExpression: null
+    isExtra: false
+    isNew: false
+    datasourceWarning: false
+    filterOptionName: filter_nmba6zloapa_vokpoppodgd
+  row_limit: 10000
+  sort_by_metric: true
+  color_scheme: blueToGreen
+  linear_color_scheme: superset_seq_1
+  show_labels: true
+  show_labels_threshold: 5
+  show_total: true
+  label_type: key_value
+  number_format: ~g
+  date_format: smart_date
+  extra_form_data: {}
+  dashboards:
+  - 12
+query_context: '{"datasource":{"id":27,"type":"table"},"force":false,"queries":[{"filters":[{"col":"fecha_estatus","op":"TEMPORAL_RANGE","val":"No
+  filter"}],"extras":{"having":"","where":""},"applied_time_extras":{},"columns":["sexo"],"metrics":[{"aggregate":"COUNT_DISTINCT","column":{"advanced_data_type":null,"certification_details":null,"certified_by":null,"column_name":"matricula","description":null,"expression":null,"filterable":true,"groupby":true,"id":786,"is_certified":false,"is_dttm":false,"python_date_format":null,"type":"STRING","type_generic":1,"verbose_name":null,"warning_markdown":null},"datasourceWarning":false,"expressionType":"SIMPLE","hasCustomLabel":true,"label":"Estudiantes:","optionName":"metric_ymb9sqfq31_iw3d9xfb6en","sqlExpression":null}],"orderby":[[{"aggregate":"COUNT_DISTINCT","column":{"advanced_data_type":null,"certification_details":null,"certified_by":null,"column_name":"matricula","description":null,"expression":null,"filterable":true,"groupby":true,"id":786,"is_certified":false,"is_dttm":false,"python_date_format":null,"type":"STRING","type_generic":1,"verbose_name":null,"warning_markdown":null},"datasourceWarning":false,"expressionType":"SIMPLE","hasCustomLabel":true,"label":"Estudiantes:","optionName":"metric_ymb9sqfq31_iw3d9xfb6en","sqlExpression":null},false]],"annotation_layers":[],"row_limit":10000,"series_limit":0,"order_desc":true,"url_params":{},"custom_params":{},"custom_form_data":{}}],"form_data":{"datasource":"27__table","viz_type":"sunburst_v2","slice_id":126,"columns":["sexo"],"metric":{"aggregate":"COUNT_DISTINCT","column":{"advanced_data_type":null,"certification_details":null,"certified_by":null,"column_name":"matricula","description":null,"expression":null,"filterable":true,"groupby":true,"id":786,"is_certified":false,"is_dttm":false,"python_date_format":null,"type":"STRING","type_generic":1,"verbose_name":null,"warning_markdown":null},"datasourceWarning":false,"expressionType":"SIMPLE","hasCustomLabel":true,"label":"Estudiantes:","optionName":"metric_ymb9sqfq31_iw3d9xfb6en","sqlExpression":null},"adhoc_filters":[{"expressionType":"SIMPLE","subject":"fecha_estatus","operator":"TEMPORAL_RANGE","operatorId":"TEMPORAL_RANGE","comparator":"No
+  filter","clause":"WHERE","sqlExpression":null,"isExtra":false,"isNew":false,"datasourceWarning":false,"filterOptionName":"filter_nmba6zloapa_vokpoppodgd"}],"row_limit":10000,"sort_by_metric":true,"color_scheme":"blueToGreen","linear_color_scheme":"superset_seq_1","show_labels":true,"show_labels_threshold":5,"show_total":true,"label_type":"key_value","number_format":"~g","date_format":"smart_date","extra_form_data":{},"dashboards":[12],"force":false,"result_format":"json","result_type":"full"},"result_format":"json","result_type":"full"}'
+cache_timeout: null
+uuid: 19cf3518-555d-4160-87cd-5df49b9ee2a4
+version: 1.0.0
+dataset_uuid: 92281792-e138-4e3b-8dd8-317bf5ba6b64

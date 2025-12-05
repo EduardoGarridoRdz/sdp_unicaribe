@@ -1,0 +1,88 @@
+slice_name: Estatus por Programa Educativo
+description: null
+certified_by: null
+certification_details: null
+viz_type: echarts_timeseries_bar
+params:
+  datasource: 27__table
+  viz_type: echarts_timeseries_bar
+  slice_id: 123
+  x_axis: programa_educativo
+  x_axis_sort_series: sum
+  x_axis_sort_series_ascending: true
+  metrics:
+  - aggregate: COUNT_DISTINCT
+    column:
+      advanced_data_type: null
+      certification_details: null
+      certified_by: null
+      column_name: matricula
+      description: null
+      expression: null
+      filterable: true
+      groupby: true
+      id: 786
+      is_certified: false
+      is_dttm: false
+      python_date_format: null
+      type: STRING
+      type_generic: 1
+      verbose_name: null
+      warning_markdown: null
+    datasourceWarning: false
+    expressionType: SIMPLE
+    hasCustomLabel: true
+    label: 'Estudiantes:'
+    optionName: metric_oq23i0pysbl_z3ghe5pwdjt
+    sqlExpression: null
+  groupby:
+  - estatus
+  adhoc_filters:
+  - expressionType: SIMPLE
+    subject: fecha_estatus
+    operator: TEMPORAL_RANGE
+    operatorId: TEMPORAL_RANGE
+    comparator: No filter
+    clause: WHERE
+    sqlExpression: null
+    isExtra: false
+    isNew: false
+    datasourceWarning: false
+    filterOptionName: filter_5cmlcv7r1n_457250m3vv3
+  row_limit: 10000
+  truncate_metric: true
+  show_empty_columns: true
+  annotation_layers: []
+  orientation: horizontal
+  x_axis_title_margin: 15
+  y_axis_title: Cantidad de Estudiantes
+  y_axis_title_margin: 30
+  y_axis_title_position: Left
+  sort_series_type: sum
+  color_scheme: blueToGreen
+  time_shift_color: true
+  show_value: true
+  only_total: true
+  show_legend: true
+  legendType: scroll
+  legendOrientation: top
+  x_axis_time_format: smart_date
+  y_axis_format: ~g
+  y_axis_bounds:
+  - null
+  - null
+  truncateXAxis: true
+  rich_tooltip: true
+  showTooltipTotal: true
+  tooltipTimeFormat: smart_date
+  extra_form_data: {}
+  dashboards:
+  - 12
+query_context: '{"datasource":{"id":27,"type":"table"},"force":false,"queries":[{"filters":[{"col":"fecha_estatus","op":"TEMPORAL_RANGE","val":"No
+  filter"}],"extras":{"having":"","where":""},"applied_time_extras":{},"columns":[{"columnType":"BASE_AXIS","sqlExpression":"programa_educativo","label":"programa_educativo","expressionType":"SQL"},"estatus"],"metrics":[{"aggregate":"COUNT_DISTINCT","column":{"advanced_data_type":null,"certification_details":null,"certified_by":null,"column_name":"matricula","description":null,"expression":null,"filterable":true,"groupby":true,"id":786,"is_certified":false,"is_dttm":false,"python_date_format":null,"type":"STRING","type_generic":1,"verbose_name":null,"warning_markdown":null},"datasourceWarning":false,"expressionType":"SIMPLE","hasCustomLabel":true,"label":"Estudiantes:","optionName":"metric_oq23i0pysbl_z3ghe5pwdjt","sqlExpression":null}],"orderby":[[{"aggregate":"COUNT_DISTINCT","column":{"advanced_data_type":null,"certification_details":null,"certified_by":null,"column_name":"matricula","description":null,"expression":null,"filterable":true,"groupby":true,"id":786,"is_certified":false,"is_dttm":false,"python_date_format":null,"type":"STRING","type_generic":1,"verbose_name":null,"warning_markdown":null},"datasourceWarning":false,"expressionType":"SIMPLE","hasCustomLabel":true,"label":"Estudiantes:","optionName":"metric_oq23i0pysbl_z3ghe5pwdjt","sqlExpression":null},false]],"annotation_layers":[],"row_limit":10000,"series_columns":["estatus"],"series_limit":0,"order_desc":true,"url_params":{},"custom_params":{},"custom_form_data":{},"time_offsets":[],"post_processing":[{"operation":"pivot","options":{"index":["programa_educativo"],"columns":["estatus"],"aggregates":{"Estudiantes:":{"operator":"mean"}},"drop_missing_columns":false}},{"operation":"rename","options":{"columns":{"Estudiantes:":null},"level":0,"inplace":true}},{"operation":"flatten"}]}],"form_data":{"datasource":"27__table","viz_type":"echarts_timeseries_bar","slice_id":123,"x_axis":"programa_educativo","x_axis_sort_series":"sum","x_axis_sort_series_ascending":true,"metrics":[{"aggregate":"COUNT_DISTINCT","column":{"advanced_data_type":null,"certification_details":null,"certified_by":null,"column_name":"matricula","description":null,"expression":null,"filterable":true,"groupby":true,"id":786,"is_certified":false,"is_dttm":false,"python_date_format":null,"type":"STRING","type_generic":1,"verbose_name":null,"warning_markdown":null},"datasourceWarning":false,"expressionType":"SIMPLE","hasCustomLabel":true,"label":"Estudiantes:","optionName":"metric_oq23i0pysbl_z3ghe5pwdjt","sqlExpression":null}],"groupby":["estatus"],"adhoc_filters":[{"expressionType":"SIMPLE","subject":"fecha_estatus","operator":"TEMPORAL_RANGE","operatorId":"TEMPORAL_RANGE","comparator":"No
+  filter","clause":"WHERE","sqlExpression":null,"isExtra":false,"isNew":false,"datasourceWarning":false,"filterOptionName":"filter_5cmlcv7r1n_457250m3vv3"}],"row_limit":10000,"truncate_metric":true,"show_empty_columns":true,"annotation_layers":[],"orientation":"horizontal","x_axis_title_margin":15,"y_axis_title":"Cantidad
+  de Estudiantes","y_axis_title_margin":30,"y_axis_title_position":"Left","sort_series_type":"sum","color_scheme":"blueToGreen","time_shift_color":true,"show_value":true,"only_total":true,"show_legend":true,"legendType":"scroll","legendOrientation":"top","x_axis_time_format":"smart_date","y_axis_format":"~g","y_axis_bounds":[null,null],"truncateXAxis":true,"rich_tooltip":true,"showTooltipTotal":true,"tooltipTimeFormat":"smart_date","extra_form_data":{},"dashboards":[12],"force":false,"result_format":"json","result_type":"full"},"result_format":"json","result_type":"full"}'
+cache_timeout: null
+uuid: 2fd14e24-e910-40fb-bafc-6b2d4ec12d9f
+version: 1.0.0
+dataset_uuid: 92281792-e138-4e3b-8dd8-317bf5ba6b64

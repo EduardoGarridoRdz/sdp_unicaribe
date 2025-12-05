@@ -1,0 +1,49 @@
+slice_name: "Tabla Pr\xE1cticas Profesionales"
+description: null
+certified_by: null
+certification_details: null
+viz_type: table
+params:
+  datasource: 28__table
+  viz_type: table
+  slice_id: 136
+  query_mode: aggregate
+  groupby:
+  - matricula
+  - nombre
+  - sexo
+  - programa_educativo
+  - num_practica
+  - empresa
+  - telefon_empresa
+  temporal_columns_lookup:
+    fecha_inicio: true
+    fecha_final: true
+  all_columns: []
+  percent_metrics: []
+  adhoc_filters:
+  - clause: WHERE
+    comparator: No filter
+    expressionType: SIMPLE
+    operator: TEMPORAL_RANGE
+    subject: fecha_inicio
+  order_by_cols: []
+  row_limit: 10000
+  table_timestamp_format: smart_date
+  page_length: 20
+  include_search: true
+  allow_render_html: true
+  show_cell_bars: true
+  color_pn: true
+  conditional_formatting: []
+  comparison_type: values
+  extra_form_data: {}
+  dashboards:
+  - 15
+query_context: '{"datasource":{"id":28,"type":"table"},"force":false,"queries":[{"filters":[{"col":"fecha_inicio","op":"TEMPORAL_RANGE","val":"No
+  filter"}],"extras":{"having":"","where":""},"applied_time_extras":{},"columns":["matricula","nombre","sexo","programa_educativo","num_practica","empresa","telefon_empresa"],"metrics":[],"orderby":[],"annotation_layers":[],"row_limit":10000,"series_limit":0,"order_desc":true,"url_params":{},"custom_params":{},"custom_form_data":{},"post_processing":[],"time_offsets":[]}],"form_data":{"datasource":"28__table","viz_type":"table","slice_id":136,"query_mode":"aggregate","groupby":["matricula","nombre","sexo","programa_educativo","num_practica","empresa","telefon_empresa"],"temporal_columns_lookup":{"fecha_inicio":true,"fecha_final":true},"all_columns":[],"percent_metrics":[],"adhoc_filters":[{"clause":"WHERE","comparator":"No
+  filter","expressionType":"SIMPLE","operator":"TEMPORAL_RANGE","subject":"fecha_inicio"}],"order_by_cols":[],"row_limit":10000,"table_timestamp_format":"smart_date","page_length":20,"include_search":true,"allow_render_html":true,"show_cell_bars":true,"color_pn":true,"conditional_formatting":[],"comparison_type":"values","extra_form_data":{},"dashboards":[15],"force":false,"result_format":"json","result_type":"full"},"result_format":"json","result_type":"full"}'
+cache_timeout: null
+uuid: fec7ac6b-2e8f-413f-83cb-03a73077669f
+version: 1.0.0
+dataset_uuid: 3f4087f0-c787-488b-b735-e1fe5c6b4c80

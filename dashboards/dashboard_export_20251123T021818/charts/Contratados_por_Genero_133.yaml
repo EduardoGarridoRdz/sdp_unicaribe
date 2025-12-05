@@ -1,0 +1,69 @@
+slice_name: "Contratados por G\xE9nero"
+description: null
+certified_by: null
+certification_details: null
+viz_type: pie
+params:
+  datasource: 28__table
+  viz_type: pie
+  groupby:
+  - sexo
+  - contratado
+  metric:
+    expressionType: SIMPLE
+    column:
+      advanced_data_type: null
+      certification_details: null
+      certified_by: null
+      column_name: matricula
+      description: null
+      expression: null
+      filterable: true
+      groupby: true
+      id: 819
+      is_certified: false
+      is_dttm: false
+      python_date_format: null
+      type: STRING
+      type_generic: 1
+      verbose_name: null
+      warning_markdown: null
+    aggregate: COUNT_DISTINCT
+    sqlExpression: null
+    datasourceWarning: false
+    hasCustomLabel: true
+    label: 'Estudiantes:'
+    optionName: metric_lr9td75a3v_nqqff0bfv6
+  adhoc_filters:
+  - clause: WHERE
+    subject: fecha_inicio
+    operator: TEMPORAL_RANGE
+    comparator: No filter
+    expressionType: SIMPLE
+  row_limit: 100
+  sort_by_metric: true
+  color_scheme: blueToGreen
+  show_labels_threshold: 5
+  show_legend: true
+  legendType: scroll
+  legendOrientation: bottom
+  label_type: key_value_percent
+  number_format: ~g
+  date_format: smart_date
+  show_labels: true
+  labels_outside: true
+  label_line: true
+  show_total: true
+  outerRadius: 70
+  donut: true
+  innerRadius: 30
+  extra_form_data: {}
+  dashboards:
+  - 15
+query_context: '{"datasource":{"id":28,"type":"table"},"force":false,"queries":[{"filters":[{"col":"fecha_inicio","op":"TEMPORAL_RANGE","val":"No
+  filter"}],"extras":{"having":"","where":""},"applied_time_extras":{},"columns":["sexo","contratado"],"metrics":[{"expressionType":"SIMPLE","column":{"advanced_data_type":null,"certification_details":null,"certified_by":null,"column_name":"matricula","description":null,"expression":null,"filterable":true,"groupby":true,"id":819,"is_certified":false,"is_dttm":false,"python_date_format":null,"type":"STRING","type_generic":1,"verbose_name":null,"warning_markdown":null},"aggregate":"COUNT_DISTINCT","sqlExpression":null,"datasourceWarning":false,"hasCustomLabel":true,"label":"Estudiantes:","optionName":"metric_lr9td75a3v_nqqff0bfv6"}],"orderby":[[{"expressionType":"SIMPLE","column":{"advanced_data_type":null,"certification_details":null,"certified_by":null,"column_name":"matricula","description":null,"expression":null,"filterable":true,"groupby":true,"id":819,"is_certified":false,"is_dttm":false,"python_date_format":null,"type":"STRING","type_generic":1,"verbose_name":null,"warning_markdown":null},"aggregate":"COUNT_DISTINCT","sqlExpression":null,"datasourceWarning":false,"hasCustomLabel":true,"label":"Estudiantes:","optionName":"metric_lr9td75a3v_nqqff0bfv6"},false]],"annotation_layers":[],"row_limit":100,"series_limit":0,"order_desc":true,"url_params":{},"custom_params":{},"custom_form_data":{}}],"form_data":{"datasource":"28__table","viz_type":"pie","groupby":["sexo","contratado"],"metric":{"expressionType":"SIMPLE","column":{"advanced_data_type":null,"certification_details":null,"certified_by":null,"column_name":"matricula","description":null,"expression":null,"filterable":true,"groupby":true,"id":819,"is_certified":false,"is_dttm":false,"python_date_format":null,"type":"STRING","type_generic":1,"verbose_name":null,"warning_markdown":null},"aggregate":"COUNT_DISTINCT","sqlExpression":null,"datasourceWarning":false,"hasCustomLabel":true,"label":"Estudiantes:","optionName":"metric_lr9td75a3v_nqqff0bfv6"},"adhoc_filters":[{"clause":"WHERE","subject":"fecha_inicio","operator":"TEMPORAL_RANGE","comparator":"No
+  filter","expressionType":"SIMPLE"}],"row_limit":100,"sort_by_metric":true,"color_scheme":"blueToGreen","show_labels_threshold":5,"show_legend":true,"legendType":"scroll","legendOrientation":"bottom","label_type":"key_value_percent","number_format":"~g","date_format":"smart_date","show_labels":true,"labels_outside":true,"label_line":true,"show_total":true,"outerRadius":70,"donut":true,"innerRadius":30,"extra_form_data":{},"dashboards":[15],"force":false,"result_format":"json","result_type":"full"},"result_format":"json","result_type":"full"}'
+cache_timeout: null
+uuid: 37fef912-ca5b-46b4-8515-f8d0b65bfe2d
+version: 1.0.0
+dataset_uuid: 3f4087f0-c787-488b-b735-e1fe5c6b4c80
